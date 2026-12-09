@@ -9,19 +9,39 @@
 
 ---
 
-## Screenshots
+## Screenshots (Side-by-Side Story & Desktop Views)
 
-### 9:16 Animated Sequence (Envelope Reveal → Couple → Event Details)
+> Click any preview below to view the full-resolution screenshot.
 
-| 1. Sealed Envelope | 2. Couple Reveal | 3. Date & Venue |
-| :---: | :---: | :---: |
-| ![Envelope Seal](docs/screenshots/envelope.png) | ![Couple Reveal](docs/screenshots/couple.png) | ![Wedding Details](docs/screenshots/details.png) |
+### 1. Mobile 9:16 Animated Sequence (`506×900`)
+Opens with a 3D wax-seal envelope flap reveal, fades smoothly into the couple announcement, and transitions to the wedding date, time, and Udaipur venue details.
 
-### Desktop Widescreen Framing (`1440×900`)
+<table>
+  <tr>
+    <th align="center">1. Sealed Envelope</th>
+    <th align="center">2. Couple Reveal</th>
+    <th align="center">3. Date & Venue</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/envelope.png" alt="Sealed Envelope" width="220" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/couple.png" alt="Couple Reveal" width="220" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/details.png" alt="Wedding Details" width="220" /></td>
+  </tr>
+</table>
 
-![Desktop Couple View](docs/screenshots/desktop-couple.png)
+### 2. Desktop Widescreen Framing (`1440×900`)
+On wider screens, the invitation renders inside a centered 9:16 cinema frame (`container-type: size` with `cqw` fluid typography).
 
-![Desktop Details View](docs/screenshots/desktop-details.png)
+<table>
+  <tr>
+    <th align="center">Desktop Couple View</th>
+    <th align="center">Desktop Details View</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/desktop-couple.png" alt="Desktop Couple View" width="380" /></td>
+    <td align="center" valign="top"><img src="docs/screenshots/desktop-details.png" alt="Desktop Details View" width="380" /></td>
+  </tr>
+</table>
 
 ---
 
